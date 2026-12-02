@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Tesseract 模型数据（24M）：代码未使用，属于遗留的未启用方案。
+# 如需接入 Tesseract，从这里恢复：https://github.com/tesseract-ocr/tessdata
+tessdata/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
